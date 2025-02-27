@@ -5,3 +5,25 @@ Throughout the week there are 3 meeting times, and each person is required to at
 ### General Meetings are on Friday at 3:30PM
 
 Every group member is required to attend their role meeting (e.g. Front-End, Back-End) and the General Meeting.
+
+### Meeting 1
+**Saturday, Feb. 1 at 10:30AM**
+* Task breakdown for project
+* Task assignments
+* Section 1 completion
+
+### Meeting 2
+**Thursday, Feb. 6 at 10AM**
+* Check-in for Project
+* Resolved issues regarding documentation issues
+
+### Meeting 3
+**Saturday, Feb. 15th at 10:30AM**
+* Sprint 1 conclusion
+* Final adjustments made
+* Agreed on submission
+
+### Meeting 4
+**Friday, Feb. 21 at 10AM**
+* Sprint 2 Announcement 
+* Task assignments
