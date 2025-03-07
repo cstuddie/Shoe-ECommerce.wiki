@@ -27,3 +27,9 @@ Every group member is required to attend their role meeting (e.g. Front-End, Bac
 **Friday, Feb. 21 at 10AM**
 * Sprint 2 Announcement 
 * Task assignments
+
+### Meeting 5
+**Friday, Feb. 28 at 10AM**
+* Sprint 2 Check-In
+* Addressed Issues that people were having
+* Made clarification for User Stories/Task breakdowns
