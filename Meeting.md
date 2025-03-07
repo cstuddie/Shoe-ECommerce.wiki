@@ -23,12 +23,12 @@ Every group member is required to attend their role meeting (e.g. Front-End, Bac
 * Final adjustments made
 * Agreed on submission
 
-### Meeting 4
+### Meeting 4 (7 minutes)
 **Friday, Feb. 21 at 10AM**
 * Sprint 2 Announcement 
 * Task assignments
 
-### Meeting 5
+### Meeting 5 (14 minutes)
 **Friday, Feb. 28 at 10AM**
 * Sprint 2 Check-In
 * Addressed Issues that people were having
