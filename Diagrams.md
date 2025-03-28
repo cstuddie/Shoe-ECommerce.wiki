@@ -1,13 +1,13 @@
 # Architecture Design
-[Architecture.Design.Diagram.pdf](https://github.com/user-attachments/files/19154621/Architecture.Design.Diagram.pdf)<br>
+[Architecture Diagram](https://github.com/cstuddie/Shoe-ECommerce/blob/main/Diagrams/Architecture.pdf)<br>
 High-level overview of the system structure, showing major components, their interactions, and deployment environments. Focuses on scalability, modularity, and technology choices.
 
 # Component Level
-[Component.Level.Design.pdf](https://github.com/user-attachments/files/19154634/Component.Level.Design.pdf) <br>
+[ComponentLevel](https://github.com/cstuddie/Shoe-ECommerce/blob/main/Diagrams/Component.pdf) <br>
 Breaks down the system into reusable functional modules (components) and their interfaces, illustrating how they connect to fulfill system requirements.
 
 # Use-Case Diagrams
-[CSE4214-UseCaseDiagrams.pdf](https://github.com/user-attachments/files/19154637/CSE4214-UseCaseDiagrams.pdf) <br>
+[Use-Case](https://github.com/cstuddie/Shoe-ECommerce/blob/main/Diagrams/CSE4214-UseCaseDiagrams.pdf) <br>
 Depicts system functionality from a user’s perspective, showing actors, use cases, and their relationships to capture requirements and scope.
 
 # Class Diagrams
