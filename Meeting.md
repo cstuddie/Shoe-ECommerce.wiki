@@ -33,3 +33,7 @@ Every group member is required to attend their role meeting (e.g. Front-End, Bac
 * Sprint 2 Check-In
 * Addressed Issues that people were having
 * Made clarification for User Stories/Task breakdowns
+
+## Back-End Meeting 1 (15 minutes)
+* Discussed our schedule for creating the CRUD functionality for users, splitting it up by Create and Remove, and Update and Delete based on the difficulties of each function. 
+* We set up a deadline plan of trying to have everything full set up by Monday evening, so Tuesday would be at most spent just making sure it all integrates with front-end well for the demo.
