@@ -36,5 +36,9 @@ Every group member is required to attend their role meeting (e.g. Front-End, Bac
 
 ### Back-End Meeting 1 (15 minutes)
 **Tuesday, Mar. 25th**
-* Discussed our schedule for creating the CRUD functionality for users, splitting it up by Create and Remove, and Update and Delete based on the difficulties of each function. 
+* Discussed our schedule for creating the CRUD functionality for users, splitting it up by Create and Read, Update, and Delete based on the difficulties of each function. 
 * We set up a deadline plan of trying to have everything full set up by Monday evening, so Tuesday would be at most spent just making sure it all integrates with front-end well for the demo.
+
+### Back-End Meeting 2 (40 Minutes)
+**Tuesday, Apr. 1st**
+* Further discussed a shift from Postgres to MySQL due to some issues we came across while setting up our database. We will be meeting again tomorrow to set up the new database in MySQL at 6, and we will be ready for CRUD functionality development. (Update: Conferred across the server afterwards rather than an over the phone meeting.)
